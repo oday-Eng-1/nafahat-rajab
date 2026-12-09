@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b5d3b">
+<meta name="description" content="نفحات رجب: ثلاثون يوماً من الدعاء والذكر والتقرب إلى الله">
+<title>نفحات رجب</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="bar">
+  <button class="lnk" data-v="home" aria-label="الرئيسية">نفحات رجب</button>
+  <div class="tools">
+    <button id="fm" aria-label="تصغير الخط">أ-</button>
+    <button id="fp" aria-label="تكبير الخط">أ+</button>
+    <button id="fv" data-v="favs">المفضلة</button>
+    <button id="th" aria-label="الوضع الليلي">🌙</button>
+  </div>
+</header>
+<main>
+<section id="home" class="view">
+  <div class="hero">
+    <div class="orn"></div>
+    <h1>نفحات رجب</h1>
+    <p class="sub">ثلاثون يوماً من الدعاء والذكر والتقرب إلى الله</p>
+    <p class="wel">في رحاب شهر رجب، افتح قلبك للدعاء، واجعل لكل يوم نصيباً من الذكر والرجاء.</p>
+    <p id="today" class="today"></p>
+  </div>
+  <div class="card big">
+    <h3>دعاء اليوم</h3>
+    <p class="dua" id="tp"></p>
+    <div class="pr"><div class="pb"><i id="pf"></i></div><small id="pt"></small></div>
+    <button class="main" id="go">ابدأ رحلة الدعاء</button>
+  </div>
+  <div class="card note"><h3>لا تنسَ أن الدعاء عبادة</h3>
+    <p class="dua">الدعاء بابٌ مفتوح في كل وقت، والله قريب يجيب دعوة الداعي إذا دعاه. اقرأ بقدر ما يتسع قلبك، بلا استعجال ولا ضغط.</p></div>
+</section>
+<section id="read" class="view" hidden>
+  <div class="dh">
+    <select id="sel" aria-label="اختر اليوم"></select>
+    <h2 id="dt"></h2><p id="di" class="intro"></p>
+  </div>
+  <div id="list"></div>
+  <div class="nav">
+    <button id="prev">السابق</button>
+    <button class="main" id="more">المزيد من الأدعية</button>
+  </div>
+  <button class="done" id="done">أكملت قراءة اليوم</button>
+  <p id="msg" class="msg" aria-live="polite"></p>
+</section>
+<section id="favs" class="view" hidden>
+  <h2>أدعيتي المفضلة</h2><div id="fl"></div>
+</section>
+</main>
+<footer class="ft">«نفحات رجب» — أدعية مأثورة من القرآن والسنة، وأدعية عامة مصاغة وغير منسوبة للنبي ﷺ. ليس لرجب دعاء واجب أو ثابت لكل يوم.<br><span class="en">Managed by Oday Iskafi</span></footer>
+<button id="top" aria-label="للأعلى" hidden>↑</button>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
