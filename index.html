@@ -6,7 +6,71 @@
 <meta name="theme-color" content="#0b5d3b">
 <meta name="description" content="نفحات رجب: ثلاثون يوماً من الدعاء والذكر والتقرب إلى الله">
 <title>نفحات رجب</title>
-<link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#fbfaf3;--card:#fff;--tx:#1d2b24;--g:#0b5d3b;--g2:#dcefe3;--au:#b8975a;--bd:#e3e8dd;--fs:1.35rem;--wm:%230b5d3b}
+[data-theme=dark]{--bg:#0f1a15;--card:#16251e;--tx:#e8efe9;--g:#5fbf8a;--g2:#1f3a2d;--au:#c9a96a;--bd:#25382e;--wm:%23ffffff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic","Geeza Pro","Segoe UI",Tahoma,serif;line-height:1.9;min-height:100vh;position:relative}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;user-select:none;opacity:.07;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='220'%3E%3Ctext x='170' y='110' text-anchor='middle' transform='rotate(-25 170 110)' font-family='Georgia,Times New Roman,serif' font-style='italic' font-size='21' fill='%230b5d3b'%3EManaged by Oday Iskafi%3C/text%3E%3C/svg%3E")}
+[data-theme=dark] body::before{opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='220'%3E%3Ctext x='170' y='110' text-anchor='middle' transform='rotate(-25 170 110)' font-family='Georgia,Times New Roman,serif' font-style='italic' font-size='21' fill='%23ffffff'%3EManaged by Oday Iskafi%3C/text%3E%3C/svg%3E")}
+.bar,main,.ft{position:relative;z-index:1}
+.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px;background:var(--g);color:#fff}
+.bar button{font:inherit;background:none;border:0;color:#fff;padding:6px 8px;cursor:pointer;font-size:1rem}
+.bar .lnk{font-size:1.25rem;font-weight:700}
+.tools{display:flex;gap:2px}
+main{max-width:720px;margin:0 auto;padding:16px 14px 24px}
+.hero{text-align:center;padding:20px 8px}
+.orn{width:44px;height:44px;margin:0 auto 6px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 2l5 10 10-5-5 10 10 5-10 5 5 10-10-5-5 10-5-10-10 5 5-10-10-5 10-5-5-10 10 5z' fill='none' stroke='%23b8975a' stroke-width='1.4'/%3E%3C/svg%3E") center/contain no-repeat}
+h1{color:var(--g);font-size:2.4rem;line-height:1.4}
+.sub{color:var(--au);font-size:1.15rem}
+.wel{margin:12px 0;font-size:1.2rem}
+.today{display:inline-block;background:var(--g2);color:var(--g);padding:2px 16px;border-radius:20px}
+.card{background:var(--card);border:1px solid var(--bd);border-top:3px solid var(--au);border-radius:14px;padding:16px;margin:14px 0;animation:in .5s ease}
+.card h3{color:var(--g);font-size:1.1rem}
+.dua{font-size:var(--fs);line-height:2.2;margin:8px 0;white-space:pre-line}
+.card small{color:var(--au);display:block}
+.acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.acts button,.nav button,.done,select{font:inherit;font-size:1rem;border:1px solid var(--g);background:var(--g2);color:var(--g);border-radius:10px;padding:6px 14px;cursor:pointer}
+button.main,.nav .main{background:var(--g);color:#fff;font-size:1.15rem;padding:10px 20px}
+.big .main{display:block;width:100%;margin-top:12px}
+.pr{display:flex;align-items:center;gap:10px}
+.pb{flex:1;height:8px;background:var(--g2);border-radius:8px;overflow:hidden}
+.pb i{display:block;height:100%;width:0;background:var(--g);transition:width .6s}
+.dh{text-align:center}
+.dh h2{color:var(--g)}
+.intro{color:var(--au);margin:4px 0 8px}
+select{margin-bottom:8px;max-width:100%}
+.nav{display:flex;gap:8px;margin:16px 0 8px}
+.nav .main{flex:1}
+.done{display:block;width:100%;margin:6px 0}
+.done.ok{background:var(--g);color:#fff}
+.msg{text-align:center;color:var(--g);min-height:1.9em}
+.ft{max-width:720px;margin:0 auto;padding:14px;text-align:center;font-size:.85rem;opacity:.75}
+.en{direction:ltr;unicode-bidi:isolate;display:inline-block;font-family:Georgia,serif;font-style:italic;margin-top:4px}
+#top{position:fixed;bottom:16px;left:16px;z-index:6;width:42px;height:42px;border-radius:50%;border:0;background:var(--g);color:#fff;font-size:1.3rem;cursor:pointer}
+[hidden]{display:none!important}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{body::before{display:none}}
+
+
+body{font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic","Geeza Pro",Tahoma,serif;-webkit-text-size-adjust:100%}
+h1,h2,h3,.bar .lnk{font-family:"Reem Kufi","Amiri",serif}
+button,select{-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:background .25s,transform .15s}
+button:active{transform:scale(.97)}
+.view{animation:in .4s ease}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
+.pg div{background:var(--g2);border-radius:10px;padding:6px 2px;text-align:center;transition:background .4s,color .4s}
+.pg b{display:block;color:var(--g);font-size:1rem}
+.pg span{font-size:1.1rem}
+.pg .nx{background:var(--g)}.pg .nx b,.pg .nx span{color:var(--bg)}
+.cdl{text-align:center}
+.cdv{direction:ltr;unicode-bidi:isolate;display:inline-block;color:var(--g);font-weight:700;margin-inline-start:6px}
+.more2{display:block;margin:6px auto 0;font:inherit;border:1px solid var(--g);background:var(--g2);color:var(--g);border-radius:10px;padding:6px 18px;cursor:pointer}
+
+</style>
 </head>
 <body>
 <header class="bar">
@@ -27,12 +91,17 @@
     <p class="wel">في رحاب شهر رجب، افتح قلبك للدعاء، واجعل لكل يوم نصيباً من الذكر والرجاء.</p>
     <p id="today" class="today"></p>
   </div>
+  <div class="card pc"><div class="ph"><h3>أوقات الصلاة</h3><select id="cty" aria-label="المدينة"></select></div>
+  <div id="pg" class="pg"></div>
+  <p class="cdl">الوقت المتبقي حتى <b id="cn"></b><span id="cd" class="cdv"></span></p>
+  <small>محسوبة فلكياً بتوقيت فلسطين، وقد تختلف دقيقة أو دقيقتين عن تقويم الأوقاف.</small></div>
   <div class="card big">
     <h3>دعاء اليوم</h3>
     <p class="dua" id="tp"></p>
     <div class="pr"><div class="pb"><i id="pf"></i></div><small id="pt"></small></div>
     <button class="main" id="go">ابدأ رحلة الدعاء</button>
   </div>
+  <h3 style="color:var(--g);margin-top:16px">حديث اليوم</h3><div id="hd"></div><button class="more2" id="hx">حديث آخر</button>
   <div class="card note"><h3>لا تنسَ أن الدعاء عبادة</h3>
     <p class="dua">الدعاء بابٌ مفتوح في كل وقت، والله قريب يجيب دعوة الداعي إذا دعاه. اقرأ بقدر ما يتسع قلبك، بلا استعجال ولا ضغط.</p></div>
 </section>
@@ -55,7 +124,208 @@
 </main>
 <footer class="ft">«نفحات رجب» — أدعية مأثورة من القرآن والسنة، وأدعية عامة مصاغة وغير منسوبة للنبي ﷺ. ليس لرجب دعاء واجب أو ثابت لكل يوم.<br><span class="en">Managed by Oday Iskafi</span></footer>
 <button id="top" aria-label="للأعلى" hidden>↑</button>
-<script src="js/data.js"></script>
-<script src="js/app.js"></script>
+<script>
+var D={};
+function Q(t,s){return{t:t,s:s+' (قرآن كريم)'}}
+function P(t,s){return{t:t,s:s}}
+function G(t){return{t:t,s:'دعاء عام مصاغ — ليس منقولاً عن النبي ﷺ'}}
+D.titles=["باب الرجاء","سكينة القلب","صدق التوجه","نور التوبة","أنس الذكر","حسن الظن","سعة الرحمة","طمأنينة الصبر","بركة الوقت","صفاء السريرة","برّ الوالدين","الاستغفار","التوكل","الشكر","فرج بعد ضيق","هداية القلب","اليقين","الرضا بالقضاء","حسن الخلق","طلب العلم","صلة الرحم","الإخلاص","الثبات","لين القلب","الرزق الطيب","دعاء للأمة","رجاء القبول","طلب العفو","حسن الختام","شكر وتمام"];
+D.intros=["خذ نفساً عميقاً، وتذكّر أن الله قريب يسمع دعاءك ويعلم ما في قلبك.","ليس المهم كثرة الكلمات، بل حضور القلب وصدق الحاجة إلى الله.","اجلس مطمئناً، وابدأ بحمد الله، ثم ارفع حاجتك بلا تكلّف.","ما أجمل أن تبدأ يومك بباب الله، فهو أرحم بك من نفسك.","اقرأ على مهل، وتوقّف عند ما يلامس قلبك وكرّره.","الله لا يملّ من دعائك، فتحدّث إليه بما يثقل صدرك.","هذا وقتٌ لك مع ربك، فاترك الهموم خلف الباب قليلاً.","قد لا تجد الكلمات، لكن الله يعلم ما في صدرك قبل أن تنطق.","ارفع يديك بيقين، فباب الرجاء لا يُغلق في وجه من أقبل.","اجعل دعاءك اليوم هادئاً صادقاً، كحديثٍ بين عبدٍ وربٍّ رحيم."];
+D.main=[
+G("اللهم يا من وسعت رحمته كل شيء، نسألك في هذا اليوم قلباً خاشعاً ولساناً ذاكراً وصدراً منشرحاً بالإيمان. اللهم نقِّ قلوبنا من الغل والحسد، وطهّر نفوسنا من الرياء والغفلة، وارزقنا صدق التوجه إليك في السر والعلن، وثبّتنا على الطاعة ما أبقيتنا."),
+G("اللهم إنا نحمدك على نعمٍ لا تُحصى، ونستغفرك من ذنوبٍ لا نحصيها. فإن قصّرنا في شكرك فلا تحرمنا فضلك، وإن أسرفنا على أنفسنا فلا تغلق دوننا باب رحمتك. اللهم ارزقنا توبةً نصوحاً لا رجعة بعدها إلى ما تكره، وعملاً صالحاً ترضى به عنا."),
+G("اللهم هوّن علينا ما أثقل صدورنا، وفرّج عنا ما ضاق به حالنا، واجبر كسر قلوبنا بجبرٍ من عندك. يا من يسمع النجوى ويكشف البلوى، لا تكِلنا إلى أنفسنا طرفة عين، وتولَّ أمرنا بلطفك، وأبدلنا بعد الخوف أمناً وبعد الهم فرجاً."),
+G("اللهم اجعل القرآن ربيع قلوبنا ونور صدورنا وجلاء أحزاننا وذهاب همومنا. وارزقنا علماً نافعاً وفهماً سديداً وعملاً متقبلاً، وأصلح لنا أهلنا وذرياتنا، وبارك لنا في أعمارنا وأوقاتنا، واجعل خير أيامنا يوم نلقاك وأنت راضٍ عنا."),
+G("اللهم ارزقنا حسن الظن بك في الرخاء والشدة، والصبر عند البلاء، والشكر عند العطاء. علّمنا كيف نرضى بقضائك، وكيف نسعى بأسبابك، ولا تجعل الدنيا أكبر همّنا ولا مبلغ علمنا، واهدنا إلى أحسن الأخلاق وأقومها."),
+G("يا رب، أنت أعلم بضعفنا وحاجتنا، فارزقنا من لدنك رحمةً تغنينا عن كل رحمة سواك. اللهم ألِّف بين قلوبنا، وأصلح ذات بيننا، واجعلنا هيّنين ليّنين، نحسن الظن ونكظم الغيظ ونعفو عمن أساء إلينا، حتى نلقاك بقلوب سليمة."),
+G("اللهم إنا أقبلنا عليك بقلوبٍ أثقلتها الذنوب، ونفوسٍ أتعبتها الدنيا، فلا تردّنا خائبين. ارزقنا لذة المناجاة، وحلاوة الطاعة، وسكينةً تنزل على قلوبنا فتطمئن، ويقيناً بأن ما عندك خير وأبقى، وأن رحمتك أوسع من خطايانا."),
+G("اللهم اجعلنا ممن إذا أُعطي شكر، وإذا ابتُلي صبر، وإذا أذنب استغفر. اللهم طهّر ألسنتنا من الكذب والغيبة، وأعيننا من الخيانة، وقلوبنا من النفاق، وأعمالنا من الرياء، واجعل سرّنا خيراً من علانيتنا."),
+G("اللهم لا تجعل مصيبتنا في ديننا، ولا تسلّط علينا بذنوبنا من لا يخافك ولا يرحمنا. اللهم احفظنا من بين أيدينا ومن خلفنا، وعن أيماننا وعن شمائلنا، وأصلح لنا شأننا كله، وسدّد خطانا في كل طريق."),
+G("اللهم يا من لا تضيع عنده الودائع، نستودعك أهلنا وأحبابنا وأعمارنا وأرزاقنا وما نخاف عليه. احفظهم بحفظك، وأحِطهم برعايتك، ولا تُرِنا فيهم مكروهاً، واجمعنا بهم على خير في الدنيا، وفي مستقر رحمتك في الآخرة."),
+G("اللهم ارزقنا قلباً يرى نعمتك فيحمد، ويرى تقصيره فيستغفر، ويرى حاجته فيدعو. اللهم أنت الغني ونحن الفقراء، فأغننا بفضلك، وأنت القوي ونحن الضعفاء، فقوِّنا بحولك، وأنت الهادي ونحن التائهون، فاهدنا إليك صراطاً مستقيماً."),
+G("اللهم إن ضاقت بنا السبل فأنت الفتّاح، وإن اشتدت الكروب فأنت الكاشف، وإن أظلمت الدروب فأنت النور. فاجعل لنا من كل همٍّ فرجاً، ومن كل ضيقٍ مخرجاً، ومن كل عسرٍ يسراً، وبلّغنا ما نرجوه برحمتك يا أرحم الراحمين.")];
+D.extra=[
+Q("رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ","سورة البقرة: 201"),
+Q("رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً إِنَّكَ أَنتَ الْوَهَّابُ","سورة آل عمران: 8"),
+P("اللهم أعنّي على ذكرك وشكرك وحسن عبادتك","مأثور — رواه أبو داود والنسائي"),
+Q("رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي","سورة طه: 25-26"),
+Q("رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا","سورة البقرة: 250"),
+P("يا مقلّب القلوب ثبّت قلبي على دينك","مأثور — رواه الترمذي"),
+Q("رَبِّ زِدْنِي عِلْمًا","سورة طه: 114"),
+Q("رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا","سورة الفرقان: 74"),
+P("اللهم أصلح لي ديني الذي هو عصمة أمري، وأصلح لي دنياي التي فيها معاشي، وأصلح لي آخرتي التي فيها معادي، واجعل الحياة زيادةً لي في كل خير، واجعل الموت راحةً لي من كل شر","مأثور — رواه مسلم"),
+Q("رَبَّنَا آتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا","سورة الكهف: 10"),
+Q("رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ","سورة القصص: 24"),
+Q("رَبَّنَا أَتْمِمْ لَنَا نُورَنَا وَاغْفِرْ لَنَا إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ","سورة التحريم: 8"),
+Q("أَنِّي مَسَّنِيَ الضُّرُّ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ","سورة الأنبياء: 83"),
+P("اللهم آتِ نفسي تقواها، وزكّها أنت خير من زكّاها، أنت وليّها ومولاها","مأثور — رواه مسلم"),
+P("اللهم إني أعوذ بك من علمٍ لا ينفع، ومن قلبٍ لا يخشع، ومن نفسٍ لا تشبع، ومن دعوةٍ لا يُستجاب لها","مأثور — رواه مسلم"),
+P("اللهم اجعل في قلبي نوراً، وفي لساني نوراً، وفي سمعي نوراً، وفي بصري نوراً","مأثور — متفق عليه"),
+P("اللهم إني أعوذ بك من الهمّ والحزن، والعجز والكسل، والبخل والجبن، وضلع الدَّين وغلبة الرجال","مأثور — رواه البخاري"),
+Q("حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ","سورة التوبة: 129"),
+P("اللهم إني أسألك العافية في الدنيا والآخرة","مأثور — رواه أبو داود وابن ماجه"),
+Q("رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِن ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ","سورة إبراهيم: 40")];
+D.par=[
+Q("رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا","سورة الإسراء: 24"),
+Q("رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ","سورة إبراهيم: 41"),
+Q("رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ وَأَصْلِحْ لِي فِي ذُرِّيَّتِي","سورة الأحقاف: 15"),
+Q("رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَن دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ","سورة نوح: 28"),
+G("اللهم اجزِ والدينا عنا خير الجزاء، وارحمهما كما ربّياني صغيراً، وأطل في عمرهما على طاعتك إن كانا حيين، وأنزلهما منازل الرحمة والرضوان إن كانا ميتين. اللهم ارزقنا برّهما، وارضَ عنا برضاهما."),
+G("اللهم اجعل والدينا من أهل رضوانك، وألبسهما ثوب الصحة والعافية، وأسعدهما في دنياهما، وبارك لهما في أعمارهما وأرزاقهما، وإن كانا قد رحلا فاجعل قبرهما روضةً من رياض الجنة، ووسّع عليهما، وآنِس وحشتهما برحمتك.")];
+D.forg=[
+Q("رَبِّ اغْفِرْ وَارْحَمْ وَأَنتَ خَيْرُ الرَّاحِمِينَ","سورة المؤمنون: 118"),
+P("اللهم إنك عفوٌّ تحب العفو فاعفُ عني","مأثور — رواه الترمذي"),
+Q("لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ","سورة الأنبياء: 87"),
+Q("رَبَّنَا آمَنَّا فَاغْفِرْ لَنَا وَارْحَمْنَا وَأَنتَ خَيْرُ الرَّاحِمِينَ","سورة المؤمنون: 109"),
+Q("رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ","سورة الأعراف: 23"),
+Q("رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِي أَمْرِنَا وَثَبِّتْ أَقْدَامَنَا","سورة آل عمران: 147"),
+Q("رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الْأَبْرَارِ","سورة آل عمران: 193"),
+P("اللهم اغفر لي خطيئتي وجهلي وإسرافي في أمري، وما أنت أعلم به مني","مأثور — متفق عليه")];
+D.riz=[
+P("اللهم اكفني بحلالك عن حرامك، وأغنني بفضلك عمّن سواك","مأثور — رواه الترمذي"),
+P("اللهم إني أسألك الهدى والتقى والعفاف والغنى","مأثور — رواه مسلم"),
+G("اللهم ارزقنا رزقاً حلالاً طيباً واسعاً مباركاً فيه، وافتح لنا أبواب التوفيق والسداد، ويسّر لنا كل عسير، ولا تجعل لغيرك علينا منّة."),
+Q("رَبَّنَا آتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا","سورة الكهف: 10"),
+P("اللهم إني أسألك علماً نافعاً، ورزقاً طيباً، وعملاً متقبلاً","مأثور — رواه ابن ماجه"),
+G("اللهم بارك لنا في أرزاقنا وأوقاتنا وأعمالنا، وارزقنا القناعة والرضا، واصرف عنا الفقر والحاجة إلى الناس، واجعل ما رزقتنا عوناً على طاعتك."),
+G("اللهم وفّقنا للعمل الصالح والكسب الحلال، وسدّد خطانا في أبواب الرزق، وأعنّا على أداء الحقوق إلى أهلها، وألهمنا الشكر على القليل قبل الكثير.")];
+D.mus=[
+Q("رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِّلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَّحِيمٌ","سورة الحشر: 10"),
+G("اللهم انصر المستضعفين من المسلمين في كل مكان، واكشف الكرب عن المكروبين، وداوِ مرضاهم، وارحم موتاهم، واجمع كلمتنا على الحق، وألّف بين قلوبنا على الخير."),
+G("اللهم اغفر للمؤمنين والمؤمنات، والمسلمين والمسلمات، الأحياء منهم والأموات، وأصلح أحوالهم، وفرّج همومهم، واحفظ بيوتهم وأبناءهم، وآمِن خوفهم."),
+G("اللهم ارحم ضعفنا وضعف أمتنا، وارزقنا وحدة الصف وصفاء القلوب، وولِّ علينا خيارنا، وأعذنا من الفتن ما ظهر منها وما بطن."),
+Q("رَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ النَّارِ","سورة آل عمران: 16"),
+G("اللهم اشفِ مرضى المسلمين، وعافِ مبتلاهم، وأطعم جائعهم، وآوِ مشرّدهم، وتقبّل شهداءهم، ولا تحرمنا أجرهم ولا تفتنّا بعدهم.")];
+D.clo=[
+Q("رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ","سورة البقرة: 127"),
+G("اللهم تقبّل منا هذا الدعاء على ضعفه وتقصيره، وما كان فيه من خير فأتمّه، وما كان فيه من تقصير فاغفره. وصلِّ وسلِّم على نبينا محمد وعلى آله وصحبه أجمعين. والحمد لله رب العالمين."),
+G("اللهم لك الحمد على ما أعطيت وعلى ما منعت، فاجعل خاتمة يومنا خيراً من أوله، واكتب لنا فيه مغفرةً ورضواناً، واجعلنا ممن يقبل عليك ولا يُعرِض عنك."),
+G("اللهم إنا ختمنا دعاءنا بالثناء عليك والصلاة على نبيك، فلا تردّ أيدينا صفراً، وأجب دعاءنا، وبلّغنا ما رجوناه منك، يا حيّ يا قيّوم، يا ذا الجلال والإكرام."),
+Q("رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ","سورة البقرة: 201")];
+D.msgs=["تقبّل الله منك، وأنعم بقلبٍ أنس بالدعاء.","جزاك الله خيراً، عُد متى شئت بلا ضغط ولا استعجال.","أحسنت، يكفي أن تكون قد أقبلت على الله بقلبك.","نسأل الله أن يتقبل منك ويشرح صدرك.","أسعدك الله، ودعاؤك بين يدي رحيمٍ كريم."];
+
+function H(t,s){return P(t,'حديث شريف — '+s)}
+D.hadith=[
+H("إنما الأعمال بالنيات، وإنما لكل امرئٍ ما نوى","متفق عليه"),
+H("الدين النصيحة","رواه مسلم"),
+H("لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه","متفق عليه"),
+H("من كان يؤمن بالله واليوم الآخر فليقل خيراً أو ليصمت","متفق عليه"),
+H("الكلمة الطيبة صدقة","متفق عليه"),
+H("تبسّمك في وجه أخيك لك صدقة","رواه الترمذي"),
+H("أحب الأعمال إلى الله أدومها وإن قلّ","متفق عليه"),
+H("اتق الله حيثما كنت، وأتبع السيئة الحسنة تمحها، وخالق الناس بخلقٍ حسن","رواه الترمذي"),
+H("الطهور شطر الإيمان","رواه مسلم"),
+H("الدعاء هو العبادة","رواه أبو داود والترمذي"),
+H("من سلك طريقاً يلتمس فيه علماً سهّل الله له به طريقاً إلى الجنة","رواه مسلم"),
+H("خيركم من تعلّم القرآن وعلّمه","رواه البخاري"),
+H("ليس الشديد بالصُّرَعة، إنما الشديد الذي يملك نفسه عند الغضب","متفق عليه"),
+H("إن الله رفيقٌ يحب الرفق في الأمر كله","متفق عليه"),
+H("كلمتان خفيفتان على اللسان، ثقيلتان في الميزان، حبيبتان إلى الرحمن: سبحان الله وبحمده، سبحان الله العظيم","متفق عليه"),
+H("الراحمون يرحمهم الرحمن، ارحموا من في الأرض يرحمكم من في السماء","رواه أبو داود والترمذي"),
+H("المسلم من سلم المسلمون من لسانه ويده","متفق عليه"),
+H("عجباً لأمر المؤمن إن أمره كله خير، وليس ذلك لأحدٍ إلا للمؤمن: إن أصابته سراء شكر فكان خيراً له، وإن أصابته ضراء صبر فكان خيراً له","رواه مسلم"),
+H("لا تغضب","رواه البخاري"),
+H("إن الله كتب الإحسان على كل شيء","رواه مسلم"),
+H("الحياء من الإيمان","متفق عليه"),
+H("يسّروا ولا تعسّروا، وبشّروا ولا تنفّروا","متفق عليه"),
+H("ما نقصت صدقةٌ من مال","رواه مسلم"),
+H("من دلّ على خيرٍ فله مثل أجر فاعله","رواه مسلم"),
+H("أقرب ما يكون العبد من ربه وهو ساجد، فأكثروا الدعاء","رواه مسلم"),
+H("المؤمن للمؤمن كالبنيان يشدّ بعضه بعضاً","متفق عليه"),
+H("مثل المؤمنين في توادّهم وتراحمهم وتعاطفهم مثل الجسد الواحد، إذا اشتكى منه عضوٌ تداعى له سائر الجسد بالسهر والحمّى","متفق عليه"),
+H("من لا يرحم لا يُرحم","متفق عليه"),
+H("انظروا إلى من هو أسفل منكم، ولا تنظروا إلى من هو فوقكم، فهو أجدر ألّا تزدروا نعمة الله عليكم","رواه مسلم"),
+H("إن الله لا ينظر إلى صوركم وأموالكم، ولكن ينظر إلى قلوبكم وأعمالكم","رواه مسلم"),
+H("إذا مات ابن آدم انقطع عمله إلا من ثلاث: صدقةٍ جارية، أو علمٍ يُنتفع به، أو ولدٍ صالحٍ يدعو له","رواه مسلم"),
+H("الصلوات الخمس، والجمعة إلى الجمعة، ورمضان إلى رمضان، مكفّراتٌ لما بينهن إذا اجتُنبت الكبائر","رواه مسلم"),
+H("من صلى الصبح فهو في ذمة الله","رواه مسلم")];
+
+(function(){'use strict';
+var K='nafahat_rajab_v1',$=function(s){return document.querySelector(s)};
+var S={day:1,shown:{},done:{},fav:[],fs:1.35,dark:false};
+try{var r=JSON.parse(localStorage.getItem(K));if(r)for(var k in r)S[k]=r[k]}catch(e){}
+function save(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}}
+function ar(n){return Number(n).toLocaleString('ar-EG')}
+var LB=['دعاء اليوم','دعاء إضافي','دعاء إضافي','دعاء للوالدين','دعاء للمغفرة والرحمة','دعاء للرزق والتوفيق','دعاء للمسلمين','دعاء ختامي'];
+function cardAt(d,n){var i=d-1,P=function(a,o){return a[(i+(o||0))%a.length]};
+ var c=[P(D.main),P(D.extra),P(D.extra,4),P(D.par),P(D.forg),P(D.riz),P(D.mus),P(D.clo)];
+ if(n<c.length)return[LB[n],c[n]];
+ var all=D.main.concat(D.extra,D.par,D.forg,D.riz,D.mus);return['دعاء إضافي',all[(n-c.length+d*5)%all.length]]}
+function hij(){try{var o={};new Intl.DateTimeFormat('en-u-ca-islamic-umalqura',{day:'numeric',month:'numeric',timeZone:TZ()}).formatToParts(new Date()).forEach(function(x){o[x.type]=x.value});return{m:+o.month,d:+o.day}}catch(e){return null}}
+function isFav(t){return S.fav.some(function(f){return f.t===t})}
+function copy(t,cb){function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();cb()}
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(cb,fb);else fb()}
+function mk(o,lab,list){var e=document.createElement('article');e.className='card';
+ e.innerHTML='<h3></h3><p class="dua"></p><small></small><div class="acts"><button data-a="c">نسخ الدعاء</button><button data-a="s">مشاركة الدعاء</button><button data-a="f"></button></div>';
+ e.children[0].textContent=lab;e.children[1].textContent=o.t;e.children[2].textContent=o.s;e._o=o;fb(e);return e}
+function fb(e){e.querySelector('[data-a=f]').textContent=isFav(e._o.t)?'★ في المفضلة':'☆ أضف للمفضلة'}
+function act(ev){var b=ev.target.closest('button[data-a]');if(!b)return;var e=b.closest('.card'),o=e._o,a=b.dataset.a;
+ var txt=o.t+'\n('+o.s+')\n\n— نفحات رجب';
+ if(a==='c')copy(txt,function(){b.textContent='تم النسخ ✓';setTimeout(function(){b.textContent='نسخ الدعاء'},1500)});
+ if(a==='s'){if(navigator.share)navigator.share({title:'نفحات رجب',text:txt,url:location.href}).catch(function(){});else copy(txt+'\n'+location.href,function(){b.textContent='تم نسخ النص ✓';setTimeout(function(){b.textContent='مشاركة الدعاء'},1500)})}
+ if(a==='f'){var i=-1;S.fav.forEach(function(f,j){if(f.t===o.t)i=j});if(i>=0)S.fav.splice(i,1);else S.fav.push(o);save();fb(e);if(!$('#favs').hidden)favs()}}
+function render(){var d=S.day,n=S.shown[d]||1,L=$('#list');L.innerHTML='';
+ for(var i=0;i<n;i++){var c=cardAt(d,i);L.appendChild(mk(c[1],c[0]))}
+ $('#dt').textContent='اليوم '+ar(d)+' — '+D.titles[d-1];$('#di').textContent=D.intros[(d-1)%D.intros.length];$('#sel').value=d;
+ var ok=S.done[d];$('#done').textContent=ok?'✓ أكملت قراءة اليوم':'أكملت قراءة اليوم';$('#done').classList.toggle('ok',!!ok);$('#msg').textContent='';prog();save()}
+function prog(){var c=Object.keys(S.done).filter(function(k){return S.done[k]}).length;$('#pf').style.width=(c/30*100)+'%';$('#pt').textContent=ar(c)+' / '+ar(30)}
+function favs(){var F=$('#fl');F.innerHTML='';if(!S.fav.length){F.innerHTML='<p class="msg">لم تضف أدعية بعد. اضغط «أضف للمفضلة» تحت أي دعاء.</p>';return}S.fav.forEach(function(o){F.appendChild(mk(o,'دعاء محفوظ'))})}
+function view(v){['home','read','favs'].forEach(function(x){$('#'+x).hidden=x!==v});if(v==='read')render();if(v==='favs')favs();if(v==='home')home();window.scrollTo(0,0)}
+function home(){var o=cardAt(S.day,0);$('#tp').textContent=o[1].t;prog();hd()}
+function more(){var d=S.day,n=S.shown[d]||1,c=cardAt(d,n);S.shown[d]=n+1;var e=mk(c[1],c[0]);$('#list').appendChild(e);save();e.scrollIntoView({behavior:'smooth',block:'start'})}
+function go(d){S.day=Math.min(30,Math.max(1,d));render()}
+var sel=$('#sel');for(var i=1;i<=30;i++){var op=document.createElement('option');op.value=i;op.textContent='اليوم '+ar(i)+' — '+D.titles[i-1];sel.appendChild(op)}
+sel.onchange=function(){go(+sel.value)};
+$('#list').onclick=act;$('#fl').onclick=act;
+$('#more').onclick=more;
+$('#prev').onclick=function(){var n=S.shown[S.day]||1;if(n>1){S.shown[S.day]=n-1;render()}else if(S.day>1)go(S.day-1)};
+$('#done').onclick=function(){S.done[S.day]=!S.done[S.day];render();if(S.done[S.day])$('#msg').textContent=D.msgs[S.day%D.msgs.length]};
+$('#go').onclick=function(){view('read')};
+document.querySelectorAll('[data-v]').forEach(function(b){b.onclick=function(){view(b.dataset.v)}});
+function theme(){document.documentElement.dataset.theme=S.dark?'dark':'light';$('#th').textContent=S.dark?'☀️':'🌙';document.documentElement.style.setProperty('--fs',S.fs+'rem')}
+$('#th').onclick=function(){S.dark=!S.dark;theme();save()};
+$('#fp').onclick=function(){S.fs=Math.min(2,S.fs+.1);theme();save()};
+$('#fm').onclick=function(){S.fs=Math.max(1.1,S.fs-.1);theme();save()};
+$('#top').onclick=function(){window.scrollTo(0,0)};
+window.addEventListener('scroll',function(){$('#top').hidden=window.scrollY<400},{passive:true});
+var CITIES=[['القدس',31.7683,35.2137,'Asia/Hebron'],['غزة',31.5017,34.4668,'Asia/Gaza'],['رام الله',31.9038,35.2034,'Asia/Hebron'],['نابلس',32.2211,35.2544,'Asia/Hebron'],['الخليل',31.5326,35.0998,'Asia/Hebron'],['بيت لحم',31.7054,35.2024,'Asia/Hebron'],['جنين',32.461,35.296,'Asia/Hebron'],['طولكرم',32.3104,35.0286,'Asia/Hebron']];
+function C(){return CITIES[S.city|0]||CITIES[0]}
+function TZ(){return C()[3]}
+function pal(t){var p={};try{new Intl.DateTimeFormat('en-US',{timeZone:TZ(),hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',second:'numeric'}).formatToParts(t).forEach(function(x){p[x.type]=+x.value})}catch(e){var u=new Date(+t+72e5);p={year:u.getUTCFullYear(),month:u.getUTCMonth()+1,day:u.getUTCDate(),hour:u.getUTCHours(),minute:u.getUTCMinutes(),second:u.getUTCSeconds()}}p.hour=p.hour%24;return p}
+function offs(t){var p=pal(t);return(Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute,p.second)-Math.floor(t/1000)*1000)/36e5}
+function fx(a,b){return a-b*Math.floor(a/b)}
+function calc(y,m,d,tz){var c=C(),lat=c[1],lng=c[2],r=Math.PI/180,sn=function(x){return Math.sin(x*r)},cs=function(x){return Math.cos(x*r)};
+ var Y=y,M=m;if(M<=2){Y--;M+=12}var A=Math.floor(Y/100),B=2-A+Math.floor(A/4),jd=Math.floor(365.25*(Y+4716))+Math.floor(30.6001*(M+1))+d+B-1524.5-lng/360;
+ function sp(t){var D=jd+t-2451545,g=fx(357.529+0.98560028*D,360),q=fx(280.459+0.98564736*D,360),L=fx(q+1.915*sn(g)+0.02*sn(2*g),360),e=23.439-3.6e-7*D,RA=fx(Math.atan2(cs(e)*sn(L),cs(L))/r/15,24);return{dc:Math.asin(sn(e)*sn(L))/r,eq:q/15-RA}}
+ function mid(t){return fx(12-sp(t).eq,24)}
+ function ang(a,t,w){var dc=sp(t).dc,x=Math.acos((-sn(a)-sn(dc)*sn(lat))/(cs(dc)*cs(lat)))/r/15;return mid(t)+(w?-x:x)}
+ var dc=sp(13/24).dc,as=ang(-Math.atan(1/(1+Math.tan(Math.abs(lat-dc)*r)))/r,13/24),k=tz-lng/15;
+ return[ang(18,5/24,1),ang(.833,6/24,1),mid(.5),as,ang(.833,.75),ang(17,.75)].map(function(h){return h+k})}
+var NM=['الفجر','الشروق','الظهر','العصر','المغرب','العشاء'],PT=[],PK='',LN=-1;
+function dg(s){return String(s).replace(/\d/g,function(d){return'٠١٢٣٤٥٦٧٨٩'[d]})}
+function f12(h){var m=Math.floor(h*60+.5),H=Math.floor(m/60)%24,x=m%60;return dg(H%12||12)+':'+dg(('0'+x).slice(-2))+' '+(H>=12?'م':'ص')}
+function grid(){$('#pg').innerHTML=NM.map(function(n,i){return'<div><b>'+n+'</b><span>'+f12(PT[i])+'</span></div>'}).join('');LN=-1}
+function dt(){try{return new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura',{day:'numeric',month:'long',year:'numeric',timeZone:TZ()}).format()+' — '+new Intl.DateTimeFormat('ar',{weekday:'long',day:'numeric',month:'long',timeZone:TZ()}).format()}catch(e){return''}}
+function hd(){var L=D.hadith,i=((S.day*7+(S.visit|0)+(S.hx|0))%L.length),b=$('#hd');b.innerHTML='';b.appendChild(mk(L[i],'حديث شريف'))}
+function newDay(p){var old=S.last;S.last=PK;var h=hij();
+ if(old!==PK)S.day=(h&&h.m===7)?Math.min(30,h.d):Math.floor(Date.UTC(p.year,p.month-1,p.day)/864e5)%30+1;
+ $('#today').textContent=(h&&h.m===7?'اليوم '+ar(h.d)+' رجب — ':'')+dt();save();
+ if(!$('#read').hidden)render();home()}
+function tick(){var n=Date.now(),p=pal(n),k=p.year+'-'+p.month+'-'+p.day;
+ if(k!==PK){PK=k;PT=calc(p.year,p.month,p.day,offs(n));grid();newDay(p)}
+ var h=p.hour+p.minute/60+p.second/3600,i=-1,j;
+ for(j=0;j<6;j++)if(PT[j]>h){i=j;break}
+ var s=Math.round(((i<0?PT[0]+24:PT[i])-h)*3600),x=i<0?0:i;
+ $('#cn').textContent=NM[x];
+ $('#cd').textContent=dg(('0'+Math.floor(s/3600)).slice(-2)+':'+('0'+Math.floor(s%3600/60)).slice(-2)+':'+('0'+s%60).slice(-2));
+ if(x!==LN){var c=$('#pg').children;for(j=0;j<c.length;j++)c[j].classList.toggle('nx',j===x);LN=x}}
+S.visit=(S.visit|0)+1;
+var cy=$('#cty');CITIES.forEach(function(c,i){var o=document.createElement('option');o.value=i;o.textContent=c[0];cy.appendChild(o)});
+cy.value=S.city|0;cy.onchange=function(){S.city=+cy.value;PK='';tick();save()};
+$('#hd').onclick=act;$('#hx').onclick=function(){S.hx=(S.hx|0)+1;save();hd()};
+theme();tick();setInterval(tick,1000);
+})();
+
+</script>
 </body>
 </html>
